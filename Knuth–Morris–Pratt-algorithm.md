@@ -75,7 +75,7 @@ For 'p' the prefix function, ? was computed previously and is as follows:
 
 ### Solution:
 
-> Initially: n = size of T = 15
+> Initially: n = size of T = 15\
 > m = size of P = 7
 
 ![Alt text](https://static.javatpoint.com/tutorial/daa/images/running-time-analysis-step-1-2.png "a title")
